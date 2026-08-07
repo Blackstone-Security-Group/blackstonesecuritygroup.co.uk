@@ -90,9 +90,15 @@ Two-man teams both alternate role 3. The pilot fits their own munitions between 
 
 ## 4. Command & Communication Protocol
 
-A drone operator is a unit force multiplier, not an independent combatant. Control of the airspace is strictly governed by element leadership:
+A drone operator is a unit force multiplier, not an independent combatant. Control of the airspace belongs to element leadership, and how tightly it is held varies by operation:
 
-* **Strict Launch Authorization:** Do **NOT** deploy a drone into the air without explicit permission from your **1IC** or **2IC**.
+* **Strict Launch Authorization (Default):** Do **NOT** deploy a drone into the air without explicit permission from your **1IC** or **2IC**. Assume this is in force unless you have been told otherwise.
+* **Discretion Is Set By The Operation:** How much latitude you get is a function of the mission, not of your own judgement. Some operations need airspace held tight: covert insertions, built-up areas with civilian traffic, anything where a drone in the air compromises surprise, or any op where friendly aviation is working the same box. Others hand the drone team a standing brief and let it run.
+* **Confirm Your Authorization At The Brief:** Before step-off, ask your squad lead which level applies. Get it in one of three forms and read it back so there is no doubt:
+  * **Strict:** every launch requires a call. The default.
+  * **Conditional:** launch freely inside stated limits, for example a named area, an altitude ceiling, a phase of the operation, or recon flights only with strikes still requiring a call.
+  * **Free:** launch at your own discretion, still reporting what is up and where. Rare, and usually only when the drone team is detached.
+* **Squad Lead Owns The Setting:** Your 1IC or 2IC can tighten or loosen your authorization at any point during the operation. A change applies the moment it is called. When in doubt, or when comms to leadership are down, fall back to strict and ask.
 * **Managing Up (The "Nudge"):** Command gets busy in a firefight. You are encouraged to give 1IC/2IC a quick verbal nudge to remind them your eye-in-the-sky asset is ready for deployment (e.g., *"1IC, Drone Op ready to pop a micro-UAV over that compound if needed"*).
 * **Reporting:** Keep comms concise. Report enemy strength, heading, and key terrain features directly to leadership using standard grid or target references.
 * **Hide Discipline:** Report a suspected compromise to leadership immediately. Displace on order; a located drone position draws indirect fire.
@@ -108,6 +114,7 @@ Before stepping off on mission, verify your pack configuration:
 * [ ] 1x Black Hornet Micro-UAV
 * [ ] 2x Spare UAV Battery
 * [ ] Entrenching Tool (detached operations)
+* [ ] Launch authorization level confirmed with squad lead (strict unless stated)
 * [ ] Standard Rifleman Ammo & Medical Supplies (streamlined for weight)
 
 **UAV Operator only:**
