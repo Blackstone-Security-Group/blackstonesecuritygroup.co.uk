@@ -22,7 +22,7 @@ These apply to **both sub-classes**. To maintain high mobility and combat effect
 * **Rifleman Core:** Retain your primary rifle, standard combat load, and basic medical/utility gear. Drop non-essential clutter to stay within standard weight margins.
 * **Primary Weapon:** Carbine or compact rifle, short enough to work in a dugout, a vehicle, or a building. Fit a 1x red dot or holographic sight and a **suppressor**; visual and audible signature give away a static hide faster than anything else.
 * **No Underslung Launchers:** Do **NOT** equip an UGL (Underslung Grenade Launcher). Adding a 40mm launcher adds unnecessary weight and violates our tactical setup profile.
-* **Sidearm:** Carry a pistol in a vest or thigh holster. It is your weapon while seated with goggles down.
+* **Sidearm:** Carry a pistol in a vest or thigh holster. It is your weapon while you are sat on the terminal and cannot bring the rifle up in time.
 * **No AT Launchers:** Do **NOT** carry a rocket launcher. Anti-armour warheads would realistically travel in the pack as drone payloads, not as a shoulder-fired systems.
 * **Armour:** Lightweight plate carrier. You spend long stretches seated or prone flying; mobility beats coverage in this role.
 * **Headgear:** High-cut helmet with headset. You need one ear on element comms and one on the ground station.
@@ -82,7 +82,7 @@ A strike is rarely a one-man job. Where numbers allow, run the MOS as a 2 to 3 m
 
 | Role                       | Primary Responsibility                                                     | Gear Focus                                                              |
 | -------------------------- | -------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| **1. Pilot**               | Flies the strike airframe onto the target.                                 | UAV terminal, FPV goggles, controller, carbine.                         |
+| **1. Pilot**               | Flies the strike airframe onto the target.                                 | UAV terminal, controller, carbine.                                      |
 | **2. Navigator / Spotter** | Runs a surveillance drone to find targets, adjust fires, and confirm hits. | Second UAV terminal, laser rangefinder, map tools, directional antenna. |
 | **3. Sentry**              | Fits munitions and fuses, manages batteries, watches the perimeter.        | Explosive ordnance kit, repair kit, spare airframes, smoke and mines.   |
 
