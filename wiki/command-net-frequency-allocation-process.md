@@ -26,6 +26,7 @@ Only the following roles may access or transmit on the Command Net:
 * Team Lead
 * RTO
 * JTAC
+* Pilot
 * Game Master
 
 All other personnel must remain on their designated short-range squad radios unless explicitly instructed otherwise.
